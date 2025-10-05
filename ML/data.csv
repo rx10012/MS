@@ -1,0 +1,12 @@
+school_id,name,address,subject,marks,rank,grade
+101,Alice,12 Baker Street,Math,88,1,A
+102,Bob,,Science,76,2,B
+103,Charlie,7 Elm Street,Math,,3,C
+104,,23 Oak Avenue,English,65,4,D
+105,Eve,8 Pine Lane,,91,,A
+106,Frank,19 Maple Road,History,58,6,
+107,Grace,3 Birch Blvd,Science,72,5,B
+108,Heidi,,Math,80,3,B
+109,Ivan,11 Cherry Street,,,"2",
+110,Judy,25 Willow Way,English,66,7,C
+
